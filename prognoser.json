@@ -398,8 +398,8 @@
   "opponent_id": 71715,
   "opponent": "TED",
   "home": true,
-  "updated": "2026-11-30T02:14:19+00:00",
-  "confidence": "låg",
+  "updated": "2026-11-30T17:26:08+00:00",
+  "confidence": "medel",
   "prediction": {
    "backs": "4 backar",
    "formation": "4-2-1-3",
@@ -408,8 +408,8 @@
    "aggression": "aggressive"
   },
   "confidences": {
-   "backs": "låg",
-   "formation": "låg",
+   "backs": "medel",
+   "formation": "medel",
    "tactic": "låg",
    "playstyle": "låg",
    "aggression": "låg"
@@ -422,7 +422,7 @@
   "opponent_id": 76369,
   "opponent": "The Wild Bunch",
   "home": false,
-  "updated": "2026-11-30T02:14:19+00:00",
+  "updated": "2026-11-30T17:26:08+00:00",
   "confidence": "låg",
   "prediction": {
    "backs": "3 backar",
@@ -446,7 +446,7 @@
   "opponent_id": 36278,
   "opponent": "INIXET BK",
   "home": true,
-  "updated": "2026-11-30T02:14:19+00:00",
+  "updated": "2026-11-30T17:26:08+00:00",
   "confidence": "hög",
   "prediction": {
    "backs": "4 backar",
@@ -458,7 +458,7 @@
   "confidences": {
    "backs": "hög",
    "formation": "medel",
-   "tactic": "medel",
+   "tactic": "låg",
    "playstyle": "medel",
    "aggression": "medel"
   }
