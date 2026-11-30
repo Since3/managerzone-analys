@@ -365,6 +365,30 @@
    "tactic": "medel",
    "playstyle": "låg",
    "aggression": "låg"
+  },
+  "outcome": {
+   "played": {
+    "backs": "4 backar",
+    "formation": "4-3-1-2",
+    "tactic": null,
+    "playstyle": null,
+    "aggression": null
+   },
+   "followed": [
+    "backs"
+   ],
+   "goals_for": 1,
+   "goals_against": 2,
+   "result": "F",
+   "gd": -1,
+   "expected": -1.73,
+   "red_cards": {
+    "for": [],
+    "against": [
+     37
+    ],
+    "early": true
+   }
   }
  },
  {
@@ -374,8 +398,8 @@
   "opponent_id": 71715,
   "opponent": "TED",
   "home": true,
-  "updated": "2026-11-26T15:47:02+00:00",
-  "confidence": "medel",
+  "updated": "2026-11-30T02:14:19+00:00",
+  "confidence": "låg",
   "prediction": {
    "backs": "4 backar",
    "formation": "4-2-1-3",
@@ -384,11 +408,59 @@
    "aggression": "aggressive"
   },
   "confidences": {
-   "backs": "medel",
-   "formation": "medel",
+   "backs": "låg",
+   "formation": "låg",
    "tactic": "låg",
    "playstyle": "låg",
    "aggression": "låg"
+  }
+ },
+ {
+  "mid": 1628449840,
+  "created": "2026-11-30T02:14:19+00:00",
+  "date": "2026-12-06 11:15",
+  "opponent_id": 76369,
+  "opponent": "The Wild Bunch",
+  "home": false,
+  "updated": "2026-11-30T02:14:19+00:00",
+  "confidence": "låg",
+  "prediction": {
+   "backs": "3 backar",
+   "formation": "3-1-2-1-3",
+   "tactic": "shortpass",
+   "playstyle": "offensive",
+   "aggression": "passive"
+  },
+  "confidences": {
+   "backs": "låg",
+   "formation": "låg",
+   "tactic": "låg",
+   "playstyle": "låg",
+   "aggression": "låg"
+  }
+ },
+ {
+  "mid": 1628449846,
+  "created": "2026-11-30T02:14:19+00:00",
+  "date": "2026-12-09 13:15",
+  "opponent_id": 36278,
+  "opponent": "INIXET BK",
+  "home": true,
+  "updated": "2026-11-30T02:14:19+00:00",
+  "confidence": "hög",
+  "prediction": {
+   "backs": "4 backar",
+   "formation": "4-2-1-3",
+   "tactic": "shortpass",
+   "playstyle": "offensive",
+   "aggression": "aggressive"
+  },
+  "confidences": {
+   "backs": "hög",
+   "formation": "medel",
+   "tactic": "medel",
+   "playstyle": "medel",
+   "aggression": "medel"
   }
  }
 ]
