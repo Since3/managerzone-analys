@@ -459,6 +459,28 @@
    "tactic": "låg",
    "playstyle": "låg",
    "aggression": "låg"
+  },
+  "outcome": {
+   "played": {
+    "backs": "4 backar",
+    "formation": "4-3-1-2",
+    "tactic": null,
+    "playstyle": null,
+    "aggression": null
+   },
+   "followed": [
+    "backs"
+   ],
+   "goals_for": 1,
+   "goals_against": 2,
+   "result": "F",
+   "gd": -1,
+   "expected": -0.55,
+   "red_cards": {
+    "for": [],
+    "against": [],
+    "early": false
+   }
   }
  },
  {
@@ -468,20 +490,20 @@
   "opponent_id": 36278,
   "opponent": "INIXET BK",
   "home": true,
-  "updated": "2026-12-04T06:21:44+00:00",
-  "confidence": "låg",
+  "updated": "2026-12-07T02:05:57+00:00",
+  "confidence": "medel",
   "prediction": {
    "backs": "4 backar",
    "formation": "4-2-1-3",
    "tactic": "shortpass",
-   "playstyle": "normal",
-   "aggression": "normal"
+   "playstyle": "offensive",
+   "aggression": "aggressive"
   },
   "confidences": {
-   "backs": "låg",
+   "backs": "medel",
    "formation": "medel",
-   "tactic": "låg",
-   "playstyle": "låg",
+   "tactic": "medel",
+   "playstyle": "medel",
    "aggression": "medel"
   }
  },
@@ -492,7 +514,7 @@
   "opponent_id": 42297,
   "opponent": "Flyinge BK",
   "home": false,
-  "updated": "2026-12-04T06:21:44+00:00",
+  "updated": "2026-12-07T02:05:57+00:00",
   "confidence": "hög",
   "prediction": {
    "backs": "4 backar",
